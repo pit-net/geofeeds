@@ -237,7 +237,6 @@
 2803:b0e0:b100::/48,CO,CO-DC,Bogota
 2803:b0e0:b200::/44,EC,EC-P,Quito
 2803:b0e0:b500::/48,GT,GT-GU,Ciudad de Guatemala
-
 38.137.219.0/24,PE,PE-LIM,Lima
 38.199.77.0/24,CO,CO-DC,Bogota
 138.99.176.0/22,PE,PE-LIM,Lima
@@ -540,4 +539,3 @@
 38.199.70.0/24,CO,CO-CAU,Popayan
 2801:155:81:100::/126,EC,EC-P,Quito
 38.56.116.0/24,PE,PE-LIM,Lima
-
